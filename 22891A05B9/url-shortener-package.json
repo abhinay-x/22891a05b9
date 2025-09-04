@@ -1,0 +1,38 @@
+{
+  "name": "url-shortener-microservice",
+  "version": "1.0.0",
+  "description": "HTTP URL Shortener Microservice with Logging Middleware - Campus Hiring Evaluation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node Backend Test Submission/server.js",
+    "dev": "nodemon Backend Test Submission/server.js",
+    "client": "cd \"Frontend Test Submission\" && npm start",
+    "build": "cd \"Frontend Test Submission\" && npm run build",
+    "test": "node test-logging.js",
+    "install-all": "npm install && cd \"Frontend Test Submission\" && npm install"
+  },
+  "keywords": [
+    "url-shortener",
+    "microservice",
+    "logging",
+    "middleware",
+    "mern",
+    "campus-hiring"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "mongoose": "^7.6.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "validator": "^13.11.0",
+    "nanoid": "^3.3.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
